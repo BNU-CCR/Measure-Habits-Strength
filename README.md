@@ -1,6 +1,6 @@
 # Person-Specific Context-Sensitive Predictability of Social Media Posting: A Digital-Trace Approach
 
-> Companion code repository for the manuscript submitted to *Computers in Human Behavior*.
+> Companion code repository for the manuscript submitted to *Journal of Social Computing*.
 
 ## Paper Overview
 
@@ -162,9 +162,6 @@ Users are grouped by quartiles:
 
 ## Citation
 
-If you use this code or the habit-strength measurement framework in your research, please cite the accompanying paper:
-
-> Zhang, L., Xi, Q., Xu, X., & Wu, Y. (2026). Beyond Posting Frequency: Measuring Social Media Posting Habit Strength Through Context-Sensitive Predictability. Manuscript submitted to *Computers in Human Behavior*.
 
 ## License
 
